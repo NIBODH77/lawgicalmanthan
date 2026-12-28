@@ -38,6 +38,7 @@ async def firm_info() -> dict:
             {"name": "Adv. Ritesh Kumar", "enrolment_no": "D/2878/2020"},
             {"name": "Adv. Akhilesh Kumar", "enrolment_no": "BR/729/2018"},
             {"name": "Adv. Vijay Gautam", "enrolment_no": "UP/16890/2021"},
+            {"name": "Adv. Sapan Kumar", "enrolment_no": "BR/3190/2023"},
         ],
         "empanelments": [
             "Union of India (Supreme Court of India)",
