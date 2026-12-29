@@ -165,8 +165,30 @@
     });
   }
 
+  function bindMobileNavDropdowns() {
+    var toggles = document.querySelectorAll(".custom-navbar li.dropdown > a");
+    toggles.forEach(function (toggle) {
+      toggle.addEventListener("click", function (event) {
+        if (window.innerWidth <= 767) {
+          event.preventDefault();
+          event.stopPropagation();
+          var parentLi = toggle.parentElement;
+          if (!parentLi) return;
+          var isOpen = parentLi.classList.contains("open");
+          document.querySelectorAll(".custom-navbar li.dropdown.open").forEach(function (item) {
+            item.classList.remove("open");
+          });
+          if (!isOpen) {
+            parentLi.classList.add("open");
+          }
+        }
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     bindContactForm();
     bindNewsletterForms();
+    bindMobileNavDropdowns();
   });
 })();

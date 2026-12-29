@@ -7,7 +7,10 @@
 
 
     /*==== Nav ====*/
-    $('.navbar-collapse a').on('click',function(){
+    $('.navbar-collapse a').on('click', function(){
+    	if ($(this).closest('li.dropdown').children('a').is(this) && window.innerWidth <= 767) {
+    		return;
+    	}
     	$(".navbar-collapse").collapse('hide');
     });	
     
@@ -171,11 +174,17 @@
 
     /*==== Smoothscroll ====*/    
 	$('#home a, .custom-navbar a').on('click', function(event) {
-		var $anchor = $(this);
-		  $('html, body').stop().animate({
-			scrollTop: $($anchor.attr('href')).offset().top - 49
-		}, 1000);
-		  event.preventDefault();
+		var href = $(this).attr('href');
+		if (!href || href.charAt(0) !== '#' || href.length < 2) {
+			return;
+		}
+		var $target = $(href);
+		if ($target.length) {
+			$('html, body').stop().animate({
+				scrollTop: $target.offset().top - 49
+			}, 1000);
+			event.preventDefault();
+		}
 	});
 	
 	/* ==== Revolution Slider ==== */
