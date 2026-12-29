@@ -87,7 +87,7 @@ async def test_firm_info_and_frontend_security():
     ) as client:
         info = await client.get("/api/firm-info")
         assert info.status_code == 200
-        assert info.json()["principal_counsel"]["enrolment_no"] == "D/2878/2020"
+        assert info.json()["principal_counsel"]["enrolment_no"] == "D/2816/2020"
 
         # Ensure backend/.env is never exposed via static routing
         env_resp = await client.get("/backend/.env")

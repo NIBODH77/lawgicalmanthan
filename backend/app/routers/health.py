@@ -30,12 +30,12 @@ async def firm_info() -> dict:
         "principal_counsel": {
             "name": "Adv. Ritesh Kumar",
             "qualifications": ["B.E. (Telecom)", "MBA", "LL.B.", "PGD-Cyber Law (ILI)"],
-            "designation": "Standing Counsel - Union of India in Supreme Court of India",
-            "enrolment_no": "D/2878/2020",
+            "designation": "Panel Counsel of Supreme Court (Union of India)",
+            "enrolment_no": "D/2816/2020",
             "bar_association": "Supreme Court Bar Association of India",
         },
         "team": [
-            {"name": "Adv. Ritesh Kumar", "enrolment_no": "D/2878/2020"},
+            {"name": "Adv. Ritesh Kumar", "enrolment_no": "D/2816/2020"},
             {"name": "Adv. Akhilesh Kumar", "enrolment_no": "BR/729/2018"},
             {"name": "Adv. Vijay Gautam", "enrolment_no": "UP/16890/2021"},
             {"name": "Adv. Sapan Kumar", "enrolment_no": "BR/3190/2023"},
