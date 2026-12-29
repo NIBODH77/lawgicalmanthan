@@ -36,9 +36,16 @@ async def firm_info() -> dict:
         },
         "team": [
             {"name": "Adv. Ritesh Kumar", "enrolment_no": "D/2816/2020"},
+            {"name": "Adv. Naresh Kumar", "enrolment_no": "UP/3565/1998"},
+            {"name": "Adv. Gaurav Singh", "enrolment_no": "D/2325/2006"},
+            {"name": "Adv. Ravi Ranjan", "enrolment_no": "D/1177/2007"},
             {"name": "Adv. Akhilesh Kumar", "enrolment_no": "BR/729/2018"},
             {"name": "Adv. Vijay Gautam", "enrolment_no": "UP/16890/2021"},
+            {"name": "Adv. Chirantan Saha", "enrolment_no": "D/9743/2022"},
+            {"name": "Adv. A N Prasad", "enrolment_no": "D/3179/2023"},
             {"name": "Adv. Sapan Kumar", "enrolment_no": "BR/3190/2023"},
+            {"name": "Adv. Abhishek Ranjan", "enrolment_no": "D/7250/2024"},
+            {"name": "Adv. Sahej Suri", "enrolment_no": "D/14199/2025"},
         ],
         "empanelments": [
             "Union of India (Supreme Court of India)",
