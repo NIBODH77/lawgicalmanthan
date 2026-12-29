@@ -26,6 +26,7 @@ Table Of Index
 @import url('https://fonts.googleapis.com/css?family=Open+Sans:400,600,700|Roboto:300,400,500,700');
 html, body {
 	min-height: 100%;
+	overflow-x: hidden;
 }
 body {
 	background: #ffffff;
@@ -1746,6 +1747,43 @@ ul.orderlist li:before {
 	display: flex;
 	margin-bottom: 30px;
 }
+#practicearea .row,
+#service .row {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+}
+#practicearea .row > [class*="col-"],
+#service .row > [class*="col-"] {
+	width: 100%;
+}
+@media (min-width: 768px) {
+	#practicearea .row > .col-sm-6,
+	#service .row > .col-sm-6,
+	.team-grid > .col-sm-6 {
+		width: 50%;
+	}
+}
+@media (min-width: 992px) {
+	#practicearea .row > .col-md-4,
+	#service .row > .col-md-4 {
+		width: 33.33333333%;
+	}
+	#practicearea .row > .col-md-6 {
+		width: 50%;
+	}
+	.team-grid > .col-md-3 {
+		width: 25%;
+	}
+}
+.footer-lwf ul.footer-contact li,
+.address li,
+.contact-now .information p {
+	overflow-wrap: break-word;
+	word-wrap: break-word;
+}
 .team-thumb.no-photo {
 	width: 100%;
 	margin-bottom: 0;
@@ -3094,22 +3132,23 @@ blockquote:after {
 	margin: 30px 30px 0 30px;
 }
 }
- @media (max-width: 990px) {
+@media (max-width: 991px) {
 h1 {
-	font-size: 52px;
+	font-size: 46px;
 }
 .is-sticky .navbar-brand {
-	display: none;
+	display: inline-block;
 }
 .custom-navbar .nav li a {
-	padding: 0px 15px;
+	padding: 0px 12px;
 }
 .custom-navbar .nav li .calltxt {
-	margin-top: 0;
-	padding: 7px 15px
+	margin-top: 8px;
+	padding: 7px 12px;
+	font-size: 14px;
 }
 .is-sticky .custom-navbar .nav li .calltxt {
-	margin-top: 0;
+	margin-top: 8px;
 }
 .navbar-header {
 	float: none;
@@ -3120,24 +3159,31 @@ h1 {
 	display: inline-block;
 }
 .custom-navbar {
-	border-bottom: 1px solid rgba(255,255,255,0.3);
-	padding-bottom: 30px;
+	border-bottom: 1px solid rgba(255,255,255,0.2);
+	padding-bottom: 12px;
 }
 .is-sticky .custom-navbar {
 	padding-bottom: 10px;
 }
 .is-sticky .custom-navbar .nav li a {
-	padding: 10px 15px;
+	padding: 10px 12px;
 }
-#home{height:auto;}
+#home, #home2 {
+	height: auto;
+	min-height: 460px;
+	padding: 120px 0 60px;
+}
+.slide-text {
+	margin-top: 0;
+}
 .servicesbox {
 	padding: 60px 30px;
 }
 .servicesbox h3 {
-	font-size: 30px;
+	font-size: 28px;
 }
 #counter .counter-number {
-	font-size: 48px;
+	font-size: 44px;
 }
 #service .service-thumb-first, #service .service-thumb-second {
 	margin-bottom: 32px;
@@ -3149,9 +3195,12 @@ ul.orderlist li {
 #team .team-thumb {
 	margin-bottom: 30px;
 }
+#team .team-grid .team-thumb.no-photo {
+	margin-bottom: 0;
+}
 .postimg {
 	margin-top: 30px;
-	margin-bottom: 30px
+	margin-bottom: 30px;
 }
 #blog, #work {
 	padding: 50px 15px;
@@ -3159,7 +3208,9 @@ ul.orderlist li {
 .taglinewrap {
 	padding: 50px 15px;
 }
-.howitwrap .stcontent{padding-bottom:0;}
+.howitwrap .stcontent {
+	padding: 35px 25px;
+}
 
 }
  @media (max-width: 880px) {
@@ -3173,26 +3224,46 @@ ul.orderlist li {
 }
  @media (max-width: 768px) {
 h1 {
-	font-size: 48px;
+	font-size: 40px;
 }
 #counter .counter-item {
-	margin-top: 28px;
-	margin-bottom: 28px;
+	margin-top: 20px;
+	margin-bottom: 20px;
 }
 }
  @media (max-width: 767px) {
 .navbar-header {
 	text-align: left;
 }
+.navbar-brand {
+	display: block;
+	float: left;
+	padding: 8px 15px;
+}
+.custom-navbar .navbar-brand img,
+.is-sticky .custom-navbar .navbar-brand img {
+	max-height: 36px;
+}
 .custom-navbar {
 	border-bottom: 0;
-	padding-bottom: 0;
+	padding-bottom: 6px;
 }
 .sticky-wrapper, .navbar-collapse.in {
 	z-index: 100000;
 }
+.navbar-collapse.in,
 .is-sticky .navbar-collapse.in {
-	background: #eee;
+	background: #141414;
+	padding: 10px 20px 18px;
+}
+.navbar-collapse.in .nav li a,
+.is-sticky .navbar-collapse.in .nav li a {
+	color: #fff;
+	line-height: 34px;
+	padding: 6px 12px;
+}
+.is-sticky .navbar-collapse.in .nav li .calltxt {
+	color: #fff;
 }
 .is-sticky .navbar-brand {
 	display: block;
@@ -3202,10 +3273,26 @@ h1 {
 }
 .custom-navbar .nav li .calltxt {
 	border-left: 0;
+	padding: 8px 12px;
+	margin-top: 4px;
 }
-
-.slidertext1, .sliderbtn, .slidertext2{padding-right:20px !important;}
-
+.team-grid > [class*="col-"] {
+	width: 100%;
+}
+.pageTitle {
+	padding: 32px 0;
+	text-align: center;
+}
+.pageTitle h1 {
+	font-size: 28px;
+}
+.breadCrumb {
+	text-align: center;
+	margin-top: 8px;
+}
+.slidertext1, .sliderbtn, .slidertext2 {
+	padding-right: 20px !important;
+}
 #about .about-desc {
 	margin-bottom: 32px;
 }
@@ -3216,40 +3303,112 @@ h1 {
 #team .team-thumb {
 	margin-bottom: 30px;
 }
-.is-sticky .custom-navbar .nav li a {
-	line-height: 30px;
+#team .team-grid .team-thumb.no-photo {
+	margin-bottom: 0;
 }
-#service .service-thumb {
+.is-sticky .custom-navbar .nav li a {
+	line-height: 32px;
 }
 #counter .counter-number {
-	font-size: 48px;
+	font-size: 40px;
 }
 .parallax-section, #packages {
-	padding: 50px 15px;
+	padding: 45px 15px;
 }
-.videowraper, .howitwrap {
-	padding: 50px 15px;
+.howitwrap {
+	padding: 0 0 35px;
+}
+.fullimg {
+	height: 230px;
+	margin: 0 0 20px 0;
+}
+.howitwrap .stcontent {
+	padding: 15px 20px;
 }
 .howlist li .iconcircle {
-	margin-bottom: 50px;
+	width: 54px;
+	height: 54px;
+	margin-right: 16px;
+	margin-bottom: 12px;
 }
-#counter{padding-top:0;}
-
-
-
+.howlist li .iconcircle i {
+	font-size: 20px;
+	margin-top: 16px;
+}
+.videowraper {
+	padding: 25px 0 0;
+}
+.video-image {
+	height: 250px;
+}
+.section-title {
+	padding-bottom: 32px;
+}
+.section-title h3 {
+	font-size: 28px;
+	line-height: 1.3;
+	margin-bottom: 30px;
+}
+.taglinewrap h2 {
+	font-size: 24px;
+	line-height: 1.3;
+}
+.taglinewrap h3 {
+	font-size: 26px;
+	line-height: 1.3;
+}
+.taglinewrap p {
+	font-size: 16px;
+	line-height: 26px;
+}
+.taglinewrap a {
+	padding: 12px 24px;
+	font-size: 16px;
+}
+.footer-bottom-area {
+	text-align: center;
+}
+.footer-bottom-area .text-right {
+	text-align: center;
+	margin-top: 6px;
+}
+#counter {
+	padding-top: 20px;
+}
 
 }
  @media (max-width: 580px) {
 h1 {
-	font-size: 29px
+	font-size: 29px;
 }
 h2 {
 	font-size: 24px;
-	line-height: 42px;
+	line-height: 34px;
 }
-h3 {
-	font-size: 12px;
-	letter-spacing: 2px;
+.section-title h3 {
+	font-size: 25px;
+	letter-spacing: 0.5px;
+}
+.servicesbox h3 {
+	font-size: 24px;
+}
+.taglinewrap h3 {
+	font-size: 24px;
+	letter-spacing: 0.5px;
+}
+.footer-lwf h3 {
+	font-size: 18px;
+}
+.attorneytop {
+	padding: 20px 15px;
+}
+.attorneytop h2 {
+	font-size: 24px;
+	line-height: 30px;
+}
+.attorneytop h3 {
+	font-size: 15px;
+	line-height: 22px;
 }
 }
  @media (max-width: 350px) {
