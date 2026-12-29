@@ -1264,7 +1264,7 @@ a.wit-btn {
 }
 .slidertext1 {
 	color: #fff;
-	font-size: 50px;
+	font-size: 44px;
 	font-weight: 700;
 	padding: 15px 0;
 	text-transform: none;
@@ -1278,17 +1278,13 @@ a.wit-btn {
 	text-transform: none;
 	font-family: 'Ubuntu', sans-serif;
 }
-.slidertext-sub {
-	color: #f0b35e;
-	font-size: 28px;
+.slidertext3 {
+	color: #fff;
+	font-size: 30px;
 	font-weight: 700;
-	padding: 12px 0;
+	padding: 15px 0;
 	text-transform: none;
 	font-family: 'Ubuntu', sans-serif;
-	text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
-}
-.slidertext1-md {
-	font-size: 40px;
 }
 .sliderpara {
 	color: #fff;
@@ -3258,7 +3254,7 @@ h1 {
 	border-left: 0;
 }
 
-.slidertext1, .sliderbtn, .slidertext2{padding-right:20px !important;}
+.slidertext1, .sliderbtn, .slidertext2, .slidertext3{padding-right:20px !important;}
 
 #about .about-desc {
 	margin-bottom: 32px;
