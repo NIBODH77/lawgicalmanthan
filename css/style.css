@@ -1278,6 +1278,18 @@ a.wit-btn {
 	text-transform: none;
 	font-family: 'Ubuntu', sans-serif;
 }
+.slidertext-sub {
+	color: #f0b35e;
+	font-size: 28px;
+	font-weight: 700;
+	padding: 12px 0;
+	text-transform: none;
+	font-family: 'Ubuntu', sans-serif;
+	text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+.slidertext1-md {
+	font-size: 40px;
+}
 .sliderpara {
 	color: #fff;
 	font-size: 18px;
